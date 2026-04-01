@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a0a;
+    color: #f0f0f0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    color: #e94560;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #888;
+}
+
+.storyboard {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.scene {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.scene:hover {
+    border-color: #e94560;
+}
+
+.scene-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 24px;
+    background: #151515;
+    border-bottom: 1px solid #222;
+}
+
+.scene-number {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e94560;
+    font-family: 'Courier New', monospace;
+}
+
+.scene-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ddd;
+}
+
+.scene-frame {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    background: #0d0d0d;
+}
+
+.frame-placeholder {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #1a1a2e;
+}
+
+.frame-placeholder svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.scene-details {
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.detail-row {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    padding: 6px 0;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    font-weight: 600;
+    color: #e94560;
+    min-width: 80px;
+    font-size: 0.9rem;
+}
+
+.value {
+    color: #ccc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 20px;
+    color: #444;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .scene-header {
+        padding: 12px 16px;
+    }
+
+    .scene-details {
+        padding: 16px;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .label {
+        min-width: auto;
+    }
+}
