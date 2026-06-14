@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xiaomi Storyboard</title>
+    <title>ROBO RUN - Storyboard</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Xiaomi - Storyboard</h1>
-        <p class="subtitle">إعلان منتج شاومي</p>
+        <h1>ROBO RUN</h1>
+        <p class="subtitle">لعبة قفز وتفادي الروبوتات وجمع النقود — ستوري بورد</p>
     </header>
 
     <main class="storyboard">
@@ -17,43 +17,29 @@
         <div class="scene">
             <div class="scene-header">
                 <span class="scene-number">01</span>
-                <span class="scene-title">المشهد الافتتاحي</span>
+                <span class="scene-title">شاشة البداية</span>
             </div>
             <div class="scene-frame">
                 <div class="frame-placeholder">
                     <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
                         <rect width="400" height="225" fill="#1a1a2e"/>
-                        <rect x="155" y="40" width="90" height="160" rx="10" fill="#16213e" stroke="#e94560" stroke-width="2"/>
-                        <rect x="162" y="55" width="76" height="130" rx="5" fill="#0f3460"/>
-                        <circle cx="200" cy="195" r="4" fill="#e94560"/>
-                        <text x="200" y="120" text-anchor="middle" fill="#e94560" font-size="14" font-family="Arial">Xiaomi</text>
-                        <!-- Glow effect -->
-                        <circle cx="200" cy="112" r="40" fill="none" stroke="#e94560" stroke-width="0.5" opacity="0.3"/>
-                        <circle cx="200" cy="112" r="55" fill="none" stroke="#e94560" stroke-width="0.3" opacity="0.15"/>
+                        <text x="200" y="85" text-anchor="middle" fill="#e94560" font-size="38" font-family="Arial" font-weight="bold">ROBO RUN</text>
+                        <text x="200" y="108" text-anchor="middle" fill="#888" font-size="11" font-family="Arial" letter-spacing="3">JUMP · DODGE · COLLECT</text>
+                        <!-- Start button -->
+                        <rect x="148" y="140" width="104" height="40" rx="20" fill="#e94560"/>
+                        <polygon points="180,152 180,168 194,160" fill="#1a1a2e"/>
+                        <text x="214" y="165" text-anchor="middle" fill="#1a1a2e" font-size="15" font-family="Arial" font-weight="bold">START</text>
+                        <!-- pulse ring -->
+                        <rect x="142" y="134" width="116" height="52" rx="26" fill="none" stroke="#e94560" stroke-width="0.6" opacity="0.4"/>
                     </svg>
                 </div>
             </div>
             <div class="scene-details">
-                <div class="detail-row">
-                    <span class="label">الحركة:</span>
-                    <span class="value">زووم بطيء على الجهاز من الأمام مع إضاءة خافتة تتصاعد تدريجياً</span>
-                </div>
-                <div class="detail-row">
-                    <span class="label">المدة:</span>
-                    <span class="value">3 ثوانٍ</span>
-                </div>
-                <div class="detail-row">
-                    <span class="label">الصوت:</span>
-                    <span class="value">موسيقى هادئة إلكترونية + صوت تشغيل الجهاز</span>
-                </div>
-                <div class="detail-row">
-                    <span class="label">النص:</span>
-                    <span class="value">—</span>
-                </div>
-                <div class="detail-row">
-                    <span class="label">ملاحظات:</span>
-                    <span class="value">خلفية داكنة، الجهاز يظهر تدريجياً مع توهج برتقالي/أحمر حول الحواف</span>
-                </div>
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">شعار اللعبة يظهر، وزر "ابدأ" ينبض في المنتصف، واللاعب يضغط للبدء</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">حتى يضغط اللاعب</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">موسيقى افتتاحية مرحة + صوت نقرة عند الضغط على ابدأ</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"ROBO RUN — اضغط ابدأ للعب"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">خلفية داكنة، الزر بارز بلون أحمر مع توهج خفيف</span></div>
             </div>
         </div>
 
@@ -61,63 +47,218 @@
         <div class="scene">
             <div class="scene-header">
                 <span class="scene-number">02</span>
-                <span class="scene-title">عرض الشاشة</span>
+                <span class="scene-title">انطلاق اللعبة</span>
             </div>
             <div class="scene-frame">
                 <div class="frame-placeholder">
                     <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
                         <rect width="400" height="225" fill="#1a1a2e"/>
-                        <!-- Phone tilted showing screen -->
-                        <g transform="translate(100, 15) rotate(5, 100, 100)">
-                            <rect x="50" y="5" width="120" height="210" rx="12" fill="#16213e" stroke="#533483" stroke-width="2"/>
-                            <rect x="58" y="20" width="104" height="175" rx="6" fill="#0f3460"/>
-                            <!-- Screen content mockup -->
-                            <rect x="65" y="30" width="90" height="12" rx="2" fill="#e94560" opacity="0.8"/>
-                            <rect x="65" y="50" width="70" height="6" rx="1" fill="#533483" opacity="0.6"/>
-                            <rect x="65" y="62" width="85" height="6" rx="1" fill="#533483" opacity="0.4"/>
-                            <rect x="65" y="74" width="60" height="6" rx="1" fill="#533483" opacity="0.3"/>
-                            <!-- Image placeholder on screen -->
-                            <rect x="65" y="90" width="90" height="50" rx="4" fill="#e94560" opacity="0.2"/>
-                            <polygon points="85,120 110,100 130,115 145,105 145,140 85,140" fill="#e94560" opacity="0.3"/>
-                            <!-- Bottom icons -->
-                            <circle cx="85" cy="165" r="5" fill="#533483" opacity="0.5"/>
-                            <circle cx="110" cy="165" r="5" fill="#e94560" opacity="0.5"/>
-                            <circle cx="135" cy="165" r="5" fill="#533483" opacity="0.5"/>
+                        <!-- ground -->
+                        <rect x="0" y="185" width="400" height="40" fill="#0f3460"/>
+                        <line x1="0" y1="185" x2="400" y2="185" stroke="#533483" stroke-width="2"/>
+                        <!-- character -->
+                        <g transform="translate(70,150)">
+                            <rect x="0" y="0" width="24" height="28" rx="8" fill="#4ecca3"/>
+                            <circle cx="12" cy="-8" r="11" fill="#4ecca3"/>
+                            <circle cx="8" cy="-9" r="2.2" fill="#1a1a2e"/>
+                            <circle cx="16" cy="-9" r="2.2" fill="#1a1a2e"/>
                         </g>
-                        <!-- Specs text -->
-                        <text x="320" y="80" text-anchor="middle" fill="#e94560" font-size="11" font-family="Arial">AMOLED</text>
-                        <text x="320" y="100" text-anchor="middle" fill="#ffffff" font-size="9" font-family="Arial" opacity="0.7">120Hz</text>
-                        <text x="320" y="120" text-anchor="middle" fill="#ffffff" font-size="9" font-family="Arial" opacity="0.7">2K Display</text>
+                        <!-- HUD hearts -->
+                        <g fill="#ff4757">
+                            <path d="M30,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z"/>
+                            <path d="M52,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z"/>
+                            <path d="M74,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z"/>
+                        </g>
+                        <!-- coin counter -->
+                        <circle cx="320" cy="26" r="9" fill="#ffd700"/>
+                        <text x="320" y="30" text-anchor="middle" fill="#1a1a2e" font-size="9" font-family="Arial" font-weight="bold">$</text>
+                        <text x="338" y="31" fill="#ffd700" font-size="14" font-family="Arial" font-weight="bold">0</text>
+                        <!-- round -->
+                        <text x="200" y="30" text-anchor="middle" fill="#fff" font-size="12" font-family="Arial" opacity="0.85">ROUND 1/3</text>
                     </svg>
                 </div>
             </div>
             <div class="scene-details">
-                <div class="detail-row">
-                    <span class="label">الحركة:</span>
-                    <span class="value">دوران الجهاز 45° مع تكبير على الشاشة، والمواصفات تظهر على الجانب</span>
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">تظهر الشخصية على الأرض وتبدأ بالجري التلقائي نحو اليسار، وتظهر واجهة اللعب</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">مستمر طوال الجولة</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">موسيقى حماسية + صوت خطوات الجري</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"الجولة ١ / ٣"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">يبدأ اللاعب بـ ٣ قلوب وعداد نقود = ٠ في الأعلى</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 3 -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">03</span>
+                <span class="scene-title">القفز فوق العوائق</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <!-- ground with gap -->
+                        <rect x="0" y="185" width="150" height="40" fill="#0f3460"/>
+                        <rect x="250" y="185" width="150" height="40" fill="#0f3460"/>
+                        <line x1="0" y1="185" x2="150" y2="185" stroke="#533483" stroke-width="2"/>
+                        <line x1="250" y1="185" x2="400" y2="185" stroke="#533483" stroke-width="2"/>
+                        <!-- jump arc -->
+                        <path d="M150,180 Q200,90 250,180" fill="none" stroke="#e94560" stroke-width="1.5" stroke-dasharray="5,5" opacity="0.7"/>
+                        <!-- character mid-air -->
+                        <g transform="translate(188,95)">
+                            <rect x="0" y="0" width="24" height="26" rx="8" fill="#4ecca3"/>
+                            <circle cx="12" cy="-8" r="11" fill="#4ecca3"/>
+                            <circle cx="8" cy="-9" r="2.2" fill="#1a1a2e"/>
+                            <circle cx="16" cy="-9" r="2.2" fill="#1a1a2e"/>
+                        </g>
+                        <text x="200" y="55" text-anchor="middle" fill="#e94560" font-size="16" font-family="Arial" font-weight="bold">JUMP!</text>
+                    </svg>
                 </div>
-                <div class="detail-row">
-                    <span class="label">المدة:</span>
-                    <span class="value">4 ثوانٍ</span>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">بضغطة زر تقفز الشخصية في قوس فوق الفجوات والعوائق</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">~ ١ ثانية لكل قفزة</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">صوت قفزة (بوينغ) قصير</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"اقفز!"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">القفز يتجنب السقوط في الفجوة أو الاصطدام بالعوائق</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 4 -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">04</span>
+                <span class="scene-title">الاصطدام بالروبوت</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <rect x="0" y="185" width="400" height="40" fill="#0f3460"/>
+                        <line x1="0" y1="185" x2="400" y2="185" stroke="#533483" stroke-width="2"/>
+                        <!-- character -->
+                        <g transform="translate(120,155)">
+                            <rect x="0" y="0" width="24" height="28" rx="8" fill="#4ecca3"/>
+                            <circle cx="12" cy="-8" r="11" fill="#4ecca3"/>
+                            <circle cx="8" cy="-9" r="2.2" fill="#1a1a2e"/>
+                            <circle cx="16" cy="-9" r="2.2" fill="#1a1a2e"/>
+                        </g>
+                        <!-- impact -->
+                        <g stroke="#e94560" stroke-width="2">
+                            <line x1="160" y1="150" x2="172" y2="142"/>
+                            <line x1="162" y1="165" x2="176" y2="165"/>
+                            <line x1="160" y1="180" x2="172" y2="188"/>
+                        </g>
+                        <!-- robot -->
+                        <g transform="translate(190,148)">
+                            <rect x="0" y="0" width="30" height="32" rx="4" fill="#8aa0b5"/>
+                            <rect x="6" y="8" width="18" height="10" rx="2" fill="#1a1a2e"/>
+                            <circle cx="11" cy="13" r="3" fill="#e94560"/>
+                            <circle cx="19" cy="13" r="3" fill="#e94560"/>
+                            <rect x="13" y="-8" width="4" height="8" fill="#8aa0b5"/>
+                            <circle cx="15" cy="-9" r="3" fill="#e94560"/>
+                            <rect x="4" y="32" width="6" height="6" fill="#533483"/>
+                            <rect x="20" y="32" width="6" height="6" fill="#533483"/>
+                        </g>
+                        <!-- HUD hearts: 2 full, 1 lost -->
+                        <g>
+                            <path d="M30,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z" fill="#ff4757"/>
+                            <path d="M52,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z" fill="#ff4757"/>
+                            <path d="M74,20 a5,5 0 0 1 8,0 a5,5 0 0 1 8,0 q0,6 -8,12 q-8,-6 -8,-12 Z" fill="#444"/>
+                        </g>
+                    </svg>
                 </div>
-                <div class="detail-row">
-                    <span class="label">الصوت:</span>
-                    <span class="value">استمرار الموسيقى + صوت سووش عند ظهور المواصفات</span>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">يقترب روبوت عدو، والاصطدام به يُفقد اللاعب قلباً مع وميض أحمر واهتزاز خفيف</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">لحظي</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">صوت اصطدام/خطأ منخفض</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"احذر الروبوت!" — القلوب: ٣ ← ٢</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">عند فقدان كل القلوب الثلاثة تنتهي الجولة</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 5 -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">05</span>
+                <span class="scene-title">جمع النقود</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <rect x="0" y="185" width="400" height="40" fill="#0f3460"/>
+                        <line x1="0" y1="185" x2="400" y2="185" stroke="#533483" stroke-width="2"/>
+                        <!-- character -->
+                        <g transform="translate(90,155)">
+                            <rect x="0" y="0" width="24" height="28" rx="8" fill="#4ecca3"/>
+                            <circle cx="12" cy="-8" r="11" fill="#4ecca3"/>
+                            <circle cx="8" cy="-9" r="2.2" fill="#1a1a2e"/>
+                            <circle cx="16" cy="-9" r="2.2" fill="#1a1a2e"/>
+                        </g>
+                        <!-- floating coins -->
+                        <g>
+                            <circle cx="180" cy="120" r="11" fill="#ffd700" stroke="#caa400" stroke-width="2"/>
+                            <text x="180" y="125" text-anchor="middle" fill="#caa400" font-size="11" font-family="Arial" font-weight="bold">$</text>
+                            <circle cx="230" cy="100" r="11" fill="#ffd700" stroke="#caa400" stroke-width="2"/>
+                            <text x="230" y="105" text-anchor="middle" fill="#caa400" font-size="11" font-family="Arial" font-weight="bold">$</text>
+                            <circle cx="280" cy="120" r="11" fill="#ffd700" stroke="#caa400" stroke-width="2"/>
+                            <text x="280" y="125" text-anchor="middle" fill="#caa400" font-size="11" font-family="Arial" font-weight="bold">$</text>
+                        </g>
+                        <!-- sparkle -->
+                        <text x="150" y="135" fill="#ffd700" font-size="14" font-family="Arial">+1</text>
+                        <!-- coin counter -->
+                        <circle cx="310" cy="26" r="9" fill="#ffd700"/>
+                        <text x="310" y="30" text-anchor="middle" fill="#1a1a2e" font-size="9" font-family="Arial" font-weight="bold">$</text>
+                        <text x="328" y="31" fill="#ffd700" font-size="14" font-family="Arial" font-weight="bold">12</text>
+                    </svg>
                 </div>
-                <div class="detail-row">
-                    <span class="label">النص:</span>
-                    <span class="value">"شاشة AMOLED بدقة 2K - معدل تحديث 120Hz"</span>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">عملات ذهبية تطفو في المسار، الشخصية تمر بها فتُجمع ويزداد العداد</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">مستمر طوال الجولة</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">صوت رنين عملة عند كل عملة تُجمع</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"النقود: ١٢"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">الهدف جمع أكبر عدد ممكن من النقود قبل نهاية الجولات</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 6 -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">06</span>
+                <span class="scene-title">النتيجة وإعادة اللعب</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <!-- results panel -->
+                        <rect x="90" y="35" width="220" height="155" rx="12" fill="#16213e" stroke="#e94560" stroke-width="1.5"/>
+                        <text x="200" y="68" text-anchor="middle" fill="#e94560" font-size="16" font-family="Arial" font-weight="bold">ROUND COMPLETE</text>
+                        <!-- big coin + total -->
+                        <circle cx="160" cy="105" r="16" fill="#ffd700" stroke="#caa400" stroke-width="2"/>
+                        <text x="160" y="111" text-anchor="middle" fill="#caa400" font-size="16" font-family="Arial" font-weight="bold">$</text>
+                        <text x="215" y="113" fill="#ffd700" font-size="30" font-family="Arial" font-weight="bold">34</text>
+                        <!-- replay button -->
+                        <rect x="135" y="140" width="130" height="34" rx="17" fill="#e94560"/>
+                        <text x="200" y="162" text-anchor="middle" fill="#1a1a2e" font-size="13" font-family="Arial" font-weight="bold">REPLAY ↻</text>
+                    </svg>
                 </div>
-                <div class="detail-row">
-                    <span class="label">ملاحظات:</span>
-                    <span class="value">التركيز على جودة الشاشة وألوانها، مع إبراز المواصفات بتأثير حركي</span>
-                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">بعد ٣ جولات تظهر لوحة النتيجة بإجمالي النقود، مع زر "إعادة"</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">حتى يضغط اللاعب</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">موسيقى نهاية + جلجلة عدّ النقاط التصاعدي</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"جمعت ٣٤ نقطة — إعادة؟"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">الضغط على إعادة يعيد اللعبة من البداية، وتتكرر الدورة هكذا</span></div>
             </div>
         </div>
     </main>
 
     <footer>
-        <p>Xiaomi Storyboard - تجربة أولية (مشهدين)</p>
+        <p>ROBO RUN Storyboard — ٦ مشاهد كاملة</p>
     </footer>
 </body>
 </html>
