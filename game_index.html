@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Game Storyboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Robot Game - Storyboard</h1>
+        <p class="subtitle">لوحة قصصية للعبة الروبوت والقلوب</p>
+    </header>
+
+    <main class="storyboard">
+        <!-- Scene 1: Start screen -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">01</span>
+                <span class="scene-title">شاشة البداية</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <text x="200" y="55" text-anchor="middle" fill="#e94560" font-size="22" font-weight="bold" font-family="Arial">ROBOT GAME</text>
+                        <!-- Play button -->
+                        <circle cx="200" cy="125" r="42" fill="none" stroke="#e94560" stroke-width="2"/>
+                        <circle cx="200" cy="125" r="52" fill="none" stroke="#e94560" stroke-width="0.5" opacity="0.4"/>
+                        <polygon points="186,103 186,147 224,125" fill="#e94560"/>
+                        <text x="200" y="200" text-anchor="middle" fill="#ffffff" font-size="13" font-family="Arial" opacity="0.8">PLAY</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">ظهور شاشة البداية مع زر التشغيل النابض في المنتصف</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">٣ ثوانٍ</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">موسيقى مقدمة مرحة + نغمة جاهزية</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"يمكنك اللعب الآن — اضغط للبدء"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">إخبار اللاعب أنه يستطيع اللعب، زر PLAY واضح ونابض</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 2: Gameplay begins, robot appears, 3 hearts -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">02</span>
+                <span class="scene-title">بدء اللعب — ظهور الروبوت</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <!-- Hearts: 3 full -->
+                        <g transform="translate(150,18) scale(1.4)">
+                            <path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/>
+                        </g>
+                        <g transform="translate(185,18) scale(1.4)">
+                            <path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/>
+                        </g>
+                        <g transform="translate(220,18) scale(1.4)">
+                            <path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/>
+                        </g>
+                        <!-- Robot -->
+                        <g transform="translate(200,135)">
+                            <line x1="0" y1="-48" x2="0" y2="-62" stroke="#533483" stroke-width="2"/>
+                            <circle cx="0" cy="-66" r="4" fill="#e94560"/>
+                            <rect x="-30" y="-48" width="60" height="46" rx="8" fill="#16213e" stroke="#533483" stroke-width="2"/>
+                            <circle cx="-12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/>
+                            <circle cx="-12" cy="-28" r="3" fill="#e94560"/>
+                            <circle cx="12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/>
+                            <circle cx="12" cy="-28" r="3" fill="#e94560"/>
+                            <rect x="-12" y="-12" width="24" height="5" rx="2.5" fill="#533483"/>
+                            <rect x="-26" y="4" width="52" height="34" rx="6" fill="#0f3460" stroke="#533483" stroke-width="2"/>
+                            <rect x="-8" y="14" width="16" height="14" rx="2" fill="#e94560" opacity="0.3"/>
+                        </g>
+                        <text x="200" y="210" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial" opacity="0.7">START!</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">دخول الروبوت إلى الساحة مع ظهور عداد القلوب (٣ قلوب ممتلئة)</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">٢ ثانية</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">صوت تشغيل الروبوت + نغمة بدء الجولة</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"ابدأ اللعب!"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">اللاعب يلعب اللعبة ويظهر الروبوت — يبدأ برصيد ٣ قلوب</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 3: Touch robot -> 2 hearts -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">03</span>
+                <span class="scene-title">لمس الروبوت — يتبقى قلبان</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <!-- Hearts: 2 full, 1 empty -->
+                        <g transform="translate(150,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/></g>
+                        <g transform="translate(185,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/></g>
+                        <g transform="translate(220,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <!-- Robot -->
+                        <g transform="translate(200,135)">
+                            <line x1="0" y1="-48" x2="0" y2="-62" stroke="#533483" stroke-width="2"/>
+                            <circle cx="0" cy="-66" r="4" fill="#e94560"/>
+                            <rect x="-30" y="-48" width="60" height="46" rx="8" fill="#16213e" stroke="#533483" stroke-width="2"/>
+                            <circle cx="-12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/><circle cx="-12" cy="-28" r="3" fill="#e94560"/>
+                            <circle cx="12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/><circle cx="12" cy="-28" r="3" fill="#e94560"/>
+                            <rect x="-12" y="-12" width="24" height="5" rx="2.5" fill="#533483"/>
+                            <rect x="-26" y="4" width="52" height="34" rx="6" fill="#0f3460" stroke="#533483" stroke-width="2"/>
+                        </g>
+                        <!-- Tap ripple -->
+                        <circle cx="222" cy="118" r="14" fill="none" stroke="#ffd166" stroke-width="2" opacity="0.9"/>
+                        <circle cx="222" cy="118" r="22" fill="none" stroke="#ffd166" stroke-width="1" opacity="0.4"/>
+                        <text x="265" y="90" fill="#ffd166" font-size="16" font-weight="bold" font-family="Arial">-1</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">اللاعب يلمس الروبوت، فيهتز الروبوت وينقص قلب — يتبقى ٢</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">١ ثانية</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">صوت لمسة + نغمة فقدان قلب</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"-1 قلب"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">عند اللمس الأول يصبح عدد القلوب ٢، تأثير موجة عند نقطة اللمس</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 4: Touch again -> 1 heart -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">04</span>
+                <span class="scene-title">لمسة أخرى — يتبقى قلب واحد</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <!-- Hearts: 1 full, 2 empty -->
+                        <g transform="translate(150,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="#e94560"/></g>
+                        <g transform="translate(185,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <g transform="translate(220,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <!-- Robot -->
+                        <g transform="translate(200,135)">
+                            <line x1="0" y1="-48" x2="0" y2="-62" stroke="#533483" stroke-width="2"/>
+                            <circle cx="0" cy="-66" r="4" fill="#e94560"/>
+                            <rect x="-30" y="-48" width="60" height="46" rx="8" fill="#16213e" stroke="#533483" stroke-width="2"/>
+                            <circle cx="-12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/><circle cx="-12" cy="-28" r="3" fill="#e94560"/>
+                            <circle cx="12" cy="-28" r="7" fill="#0f3460" stroke="#e94560" stroke-width="1.5"/><circle cx="12" cy="-28" r="3" fill="#e94560"/>
+                            <rect x="-12" y="-12" width="24" height="5" rx="2.5" fill="#533483"/>
+                            <rect x="-26" y="4" width="52" height="34" rx="6" fill="#0f3460" stroke="#533483" stroke-width="2"/>
+                        </g>
+                        <circle cx="178" cy="118" r="14" fill="none" stroke="#ffd166" stroke-width="2" opacity="0.9"/>
+                        <circle cx="178" cy="118" r="22" fill="none" stroke="#ffd166" stroke-width="1" opacity="0.4"/>
+                        <text x="115" y="90" fill="#ffd166" font-size="16" font-weight="bold" font-family="Arial">-1</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">لمسة ثانية على الروبوت، ينقص قلب آخر — يتبقى ١</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">١ ثانية</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">نغمة فقدان قلب أعلى حدة (تحذير)</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"-1 قلب — احترس!"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">عند اللمس مرة أخرى يصبح عدد القلوب ١، يبدأ القلب الأخير بالوميض</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 5: Touch again -> lose -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">05</span>
+                <span class="scene-title">لمسة أخيرة — الخسارة</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#2a0f14"/>
+                        <!-- Hearts: 0 full, 3 empty -->
+                        <g transform="translate(150,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <g transform="translate(185,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <g transform="translate(220,18) scale(1.4)"><path d="M0,4 C0,1 3,-1 6,2 C9,-1 12,1 12,4 C12,7 6,11 6,11 C6,11 0,7 0,4 Z" fill="none" stroke="#555" stroke-width="1.2"/></g>
+                        <!-- Robot powered down (X eyes, tilted) -->
+                        <g transform="translate(200,138) rotate(8)">
+                            <line x1="0" y1="-48" x2="0" y2="-62" stroke="#533483" stroke-width="2"/>
+                            <circle cx="0" cy="-66" r="4" fill="#555"/>
+                            <rect x="-30" y="-48" width="60" height="46" rx="8" fill="#16213e" stroke="#e94560" stroke-width="2"/>
+                            <path d="M-17,-33 L-7,-23 M-7,-33 L-17,-23" stroke="#e94560" stroke-width="2.5"/>
+                            <path d="M7,-33 L17,-23 M17,-33 L7,-23" stroke="#e94560" stroke-width="2.5"/>
+                            <path d="M-10,-9 Q0,-15 10,-9" fill="none" stroke="#533483" stroke-width="2.5"/>
+                            <rect x="-26" y="4" width="52" height="34" rx="6" fill="#0f3460" stroke="#e94560" stroke-width="2"/>
+                        </g>
+                        <text x="200" y="205" text-anchor="middle" fill="#e94560" font-size="18" font-weight="bold" font-family="Arial">YOU LOSE</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">اللمسة الثالثة تنهي القلوب (٠)، يتوقف الروبوت ويميل — خسارة</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">٢ ثانية</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">نغمة خسارة هابطة + اهتزاز الشاشة</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"خسرت!"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">عند اللمس مرة أخرى تنفد القلوب فيخسر اللاعب، خلفية تومض بالأحمر</span></div>
+            </div>
+        </div>
+
+        <!-- Scene 6: Game over -->
+        <div class="scene">
+            <div class="scene-header">
+                <span class="scene-number">06</span>
+                <span class="scene-title">انتهت اللعبة</span>
+            </div>
+            <div class="scene-frame">
+                <div class="frame-placeholder">
+                    <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="225" fill="#1a1a2e"/>
+                        <rect x="60" y="50" width="280" height="125" rx="12" fill="#16213e" stroke="#e94560" stroke-width="2"/>
+                        <text x="200" y="95" text-anchor="middle" fill="#e94560" font-size="22" font-weight="bold" font-family="Arial">GAME OVER</text>
+                        <!-- Restart icon -->
+                        <path d="M188,128 A14,14 0 1 1 200,142" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.85"/>
+                        <polygon points="184,118 192,124 184,130" fill="#ffffff" opacity="0.85"/>
+                        <text x="200" y="165" text-anchor="middle" fill="#ffffff" font-size="11" font-family="Arial" opacity="0.7">REPLAY</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="scene-details">
+                <div class="detail-row"><span class="label">الحركة:</span><span class="value">ظهور شاشة نهاية اللعبة مع زر إعادة اللعب</span></div>
+                <div class="detail-row"><span class="label">المدة:</span><span class="value">يبقى حتى تفاعل اللاعب</span></div>
+                <div class="detail-row"><span class="label">الصوت:</span><span class="value">موسيقى نهاية + نقرة عند الضغط على الإعادة</span></div>
+                <div class="detail-row"><span class="label">النص:</span><span class="value">"انتهت اللعبة — العب مرة أخرى؟"</span></div>
+                <div class="detail-row"><span class="label">ملاحظات:</span><span class="value">عند النقر مرة أخرى تنتهي اللعبة وتظهر شاشة GAME OVER مع زر REPLAY</span></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Robot Game Storyboard — ٦ مشاهد</p>
+    </footer>
+</body>
+</html>
